@@ -1,0 +1,122 @@
+Date,"Flight number",From,To,"Dep time","Arr time",Duration,Airline,Aircraft,Registration,"Seat number","Seat type","Flight class","Flight reason",Note,Dep_id,Arr_id,Airline_id,Aircraft_id
+2018-01-18,G3-4909,"Fortaleza / Fortaleza (FOR/SBFZ)","Goiania / Goiania (GYN/SBGO)",00:50:00,04:35:00,02:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",,18F,1,1,2,"Coming back to the reality",916,1084,330,231
+2015-11-17,O66270,"Fortaleza / Fortaleza (FOR/SBFZ)","Rio de Janeiro / Galeao (GIG/SBGL)",04:04:00,08:20:00,03:16:00,"Avianca Brazil (O6/ONE)","Airbus A320-200 (A320)",,,2,1,2,,916,991,1372,2059
+2015-09-01,TP30,"Fortaleza / Fortaleza (FOR/SBFZ)","Lisbon / Portela (LIS/LPPT)",20:00:00,07:05:00,08:05:00,"TAP Air Portugal (TP/TAP)","Airbus A330-200 (A332)",,,1,1,2,,916,1632,753,30
+2015-09-02,TP806,"Lisbon / Portela (LIS/LPPT)","Milan / Malpensa (MXP/LIMC)",08:40:00,12:15:00,02:35:00,"TAP Air Portugal (TP/TAP)","Airbus A320 (A320)",,,3,1,2,,1632,1983,753,27
+2015-09-08,TP803,"Milan / Malpensa (MXP/LIMC)","Lisbon / Portela (LIS/LPPT)",12:20:00,14:05:00,02:45:00,"TAP Air Portugal (TP/TAP)"," ()",,,2,1,2,,1983,1632,753,2074
+2015-09-08,TP31,"Lisbon / Portela (LIS/LPPT)","Fortaleza / Fortaleza (FOR/SBFZ)",15:00:00,18:30:00,06:30:00,"TAP Air Portugal (TP/TAP)","Airbus A330-200 (A332)",,,1,1,2,,1632,916,753,30
+2015-09-17,ONE6271,"Rio de Janeiro / Galeao (GIG/SBGL)","Fortaleza / Fortaleza (FOR/SBFZ)",20:38:00,22:40:00,03:02:00,"Avianca Brazil (O6/ONE)","Airbus A320 (A320)",,,2,1,2,,991,916,1372,27
+2017-02-04,JJ3515,"Recife / Recife (REC/SBRF)","Sao Paulo / Guarulhos (GRU/SBGR)",06:45:00,10:50:00,03:05:00,"LATAM Brasil (JJ/TAM)","Airbus A321-200 (A321)",,D22,3,1,2,,2498,1043,133,2076
+2017-12-11,JJ3777,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",10:12:00,11:55:00,01:43:00,"LATAM Brasil (JJ/TAM)"," ()",,,3,1,1,,1084,1043,133,2074
+2017-12-11,JJ3930,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",12:55:00,15:16:00,03:21:00,"LATAM Brasil (JJ/TAM)","Airbus A320-200 (A320)",,,1,1,1,,1043,916,133,2059
+2017-09-17,JJ4535,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",10:32:00,12:05:00,01:33:00,"LATAM Brasil (JJ/TAM)","Airbus A320-200 (A320)",,,3,1,2,,1084,1043,133,2059
+2017-09-17,JJ3633,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",20:00:00,22:23:00,03:23:00,"LATAM Brasil (JJ/TAM)","Airbus A321-200 (A321)",,,1,1,2,,1043,916,133,2076
+2017-09-23,JJ3189,"Fortaleza / Fortaleza (FOR/SBFZ)","Sao Paulo / Guarulhos (GRU/SBGR)",09:55:00,14:25:00,03:30:00,"LATAM Brasil (JJ/TAM)","Airbus A321-200 (A321)",,,1,1,2,,916,1043,133,2076
+2018-07-21,2697,"Goiania / Goiania (GYN/SBGO)","Belo Horizonte / Tancredo Neves International (CNF/SBCF)",19:16:00,20:30:00,01:14:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",,8D,1,1,1,"My first flight in an ERJ 195",1084,587,1112,2016
+2018-07-21,AZU2697,"Belo Horizonte / Tancredo Neves International (CNF/SBCF)","Fortaleza / Fortaleza (FOR/SBFZ)",21:40:00,23:40:00,03:00:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320 (A320)",,10F,1,1,1,,587,916,1112,27
+2018-08-15,AD5122,"Fortaleza / Fortaleza (FOR/SBFZ)","Belo Horizonte / Tancredo Neves International (CNF/SBCF)",06:45:00,10:40:00,02:55:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",,10A,1,1,1,"My first flight in an A320neo",916,587,1112,2127
+2018-08-15,AZU4442,"Belo Horizonte / Tancredo Neves International (CNF/SBCF)","Goiania / Goiania (GYN/SBGO)",13:50:00,15:20:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",,12A,1,1,1,,587,1084,1112,2016
+2018-11-29,G31435,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",05:45:00,07:30:00,01:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGO,28F,1,1,1,,1084,1043,330,231
+2018-11-29,G31522,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",10:20:00,12:40:00,03:20:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGP,11A,1,1,1,,1043,916,330,231
+2018-12-15,G31529,"Fortaleza / Fortaleza (FOR/SBFZ)","Sao Paulo / Guarulhos (GRU/SBGR)",02:05:00,06:40:00,03:35:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGM,23F,1,1,1,,916,1043,330,231
+2018-12-15,G31436,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",09:50:00,11:25:00,01:35:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGO,22D,3,1,1,,1043,1084,330,231
+2017-02-04,,"Fortaleza / Fortaleza (FOR/SBFZ)","Recife / Recife (REC/SBRF)",05:00:00,06:15:00,01:15:00,"LATAM Brasil (JJ/TAM)","Airbus A320-200 (A320)",,,1,1,2,,916,2498,133,2059
+2019-02-12,G31764,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",13:30:00,16:00:00,02:30:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GTF,19C,3,1,4,,407,916,330,231
+2019-02-16,LA3472,"Fortaleza / Fortaleza (FOR/SBFZ)","Brasilia / Brasilia (BSB/SBBR)",06:05:00,08:47:00,02:42:00,"LATAM Airlines (LA/LAN)","Airbus A321-200 (A321)",PT-MXA,24D,3,1,4,,916,407,2656,2076
+2019-08-27,AF6311,"Brasilia / Brasilia (BSB/SBBR)","Sao Paulo / Guarulhos (GRU/SBGR)",15:00:00,16:45:00,01:45:00,"Air France (AF/AFR)","Boeing 737-700 (B737)",,,1,1,2,,407,1043,34,230
+2019-08-27,AF459,"Sao Paulo / Guarulhos (GRU/SBGR)","Paris / Charles de Gaulle (CDG/LFPG)",18:55:00,11:15:00,11:20:00,"Air France (AF/AFR)","Boeing 777-200 (B772)",F-GSPC,,3,1,2,,1043,509,34,246
+2019-08-28,AF7972,"Paris / Charles de Gaulle (CDG/LFPG)","Tallinn / Ulemiste (TLL/EETN)",18:40:00,22:25:00,02:45:00,"Air France (AF/AFR)","Bombardier CS300 (BCS3)",,,1,1,2,,509,2956,34,2113
+2019-09-04,AF7973,"Tallinn / Ulemiste (TLL/EETN)","Paris / Charles de Gaulle (CDG/LFPG)",16:00:00,17:55:00,02:55:00,"Air France (AF/AFR)","Bombardier CS300 (BCS3)",,,1,1,2,,2956,509,34,2113
+2019-09-04,AF442,"Paris / Charles de Gaulle (CDG/LFPG)","Rio de Janeiro / Galeao (GIG/SBGL)",23:35:00,05:50:00,11:15:00,"Air France (AF/AFR)","Boeing 777-300ER (B77W)",F-GZNK,48A,1,1,2,,509,991,34,2023
+2019-09-04,AF4177,"Rio de Janeiro / Galeao (GIG/SBGL)","Brasilia / Brasilia (BSB/SBBR)",07:15:00,09:00:00,01:45:00,"Air France (AF/AFR)","Boeing 737-800 (B738)",,29F,1,1,2,,991,407,34,231
+2019-10-03,LA3463,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Congonhas (CGH/SBSP)",13:35:00,15:05:00,01:30:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MYQ,25E,2,1,1,,1084,533,2656,27
+2019-10-03,LA3710,"Sao Paulo / Congonhas (CGH/SBSP)","Brasilia / Brasilia (BSB/SBBR)",15:50:00,17:40:00,01:50:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MYQ,27B,2,1,1,,533,407,2656,27
+2019-10-03,LA3976,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",20:10:00,22:47:00,02:37:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-XPH,36F,1,1,1,"Maju's birth",407,916,2656,28
+2019-10-07,LA9030,"Fortaleza / Fortaleza (FOR/SBFZ)","Sao Paulo / Guarulhos (GRU/SBGR)",20:55:00,00:35:00,03:40:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-XPL,29D,3,1,1,,916,1043,2656,28
+2019-10-08,LA3702,"Sao Paulo / Congonhas (CGH/SBSP)","Goiania / Goiania (GYN/SBGO)",06:20:00,08:00:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MHG,22B,2,1,1,,533,1084,2656,27
+2020-01-16,AD4289,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",06:00:00,07:25:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",PR-AYL,11A,1,1,1,"Very first time at VCP",1084,3150,1112,2016
+2020-01-16,AD4470,"Campinas / Viracopos (VCP/SBKP)","Fortaleza / Fortaleza (FOR/SBFZ)",09:35:00,13:05:00,03:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRO,14F,1,1,1,,3150,916,1112,2127
+2020-02-01,AD2893,"Fortaleza / Fortaleza (FOR/SBFZ)","Recife / Recife (REC/SBRF)",16:15:00,17:35:00,01:20:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320-200 (A320)",,,0,1,1,,916,2498,1112,2059
+2020-02-01,AD5514,"Recife / Recife (REC/SBRF)","Goiania / Goiania (GYN/SBGO)",18:50:00,21:35:00,02:45:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",,,3,4,1,,2498,1084,1112,2016
+2017-02-04,LA3546,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",16:50:00,18:30:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A320-200 (A320)",,,1,1,4,"Moving to Goiânia",1043,1084,2656,2059
+2017-09-23,JJ3430,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",16:45:00,18:05:00,01:20:00,"LATAM Brasil (JJ/TAM)","Airbus A320 (A320)",,,1,1,4,,1043,1084,133,27
+2020-12-15,G31163,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",11:00:00,12:45:00,01:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",,6D,3,1,1,,1084,1043,330,231
+2020-12-15,G31784,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",23:00:00,02:40:00,03:40:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",,1A,3,4,1,,1043,916,330,231
+2021-01-18,G39156,"Fortaleza / Fortaleza (FOR/SBFZ)","Goiania / Goiania (GYN/SBGO)",23:00:00,01:50:00,02:50:00,"GOL (G3/GLO)","Boeing 737-700 (B737)",PR-VBU,21B,2,1,1,,916,1084,330,230
+2021-08-09,LA4773,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",07:25:00,09:00:00,01:35:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-MXB,29D,3,1,1,"First visit to Aparecida do Norte, Ubatuba and Paraty.",1043,1084,2656,28
+2021-08-05,G1163,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",10:50:00,12:20:00,01:30:00,"GOL (G3/GLO)","Boeing 737-700 (B737)",,6D,3,1,1,,1084,1043,330,230
+2021-12-26,G31709,"Fortaleza / Fortaleza (FOR/SBFZ)","Brasilia / Brasilia (BSB/SBBR)",17:30:00,20:10:00,02:40:00,"GOL (G3/GLO)","Boeing 737 MAX 8 (B38M)",,,1,1,1,,916,407,330,2123
+2021-11-30,G31708,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",09:00:00,11:40:00,02:40:00,"GOL (G3/GLO)","Boeing 737 MAX 8 (B38M)",,,1,1,1,,407,916,330,2123
+2022-04-13,G31435,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",07:10:00,08:50:00,01:40:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GUJ,11C,3,1,0,,1084,1043,330,231
+2022-04-13,G31522,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",09:30:00,12:55:00,03:25:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGD,13A,1,1,4,,1043,916,330,231
+2022-04-27,AD2694,"Campinas / Viracopos (VCP/SBKP)","Goiania / Goiania (GYN/SBGO)",18:00:00,19:30:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRT,16A,1,1,4,,3150,1084,1112,2127
+2022-04-27,AD4669,"Fortaleza / Fortaleza (FOR/SBFZ)","Campinas / Viracopos (VCP/SBKP)",13:10:00,16:40:00,03:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A321neo (A21N)",PR-YJF,31A,1,1,4,,916,3150,1112,2128
+2022-10-02,AD4567,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",15:35:00,17:05:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YYK,9E,2,0,1,,1084,3150,1112,2127
+2022-10-02,AD4025,"Campinas / Viracopos (VCP/SBKP)","Maceio / Maceio (MCZ/SBMO)",22:10:00,01:00:00,02:50:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRF,9E,2,1,1,,3150,1775,1112,2127
+2022-10-09,AD4527,"Maceio / Maceio (MCZ/SBMO)","Recife / Recife (REC/SBRF)",13:30:00,14:20:00,00:50:00,"Azul Brazilian Airlines (AD/AZU)","ATR 72-600 (AT76)",PR-AQJ,10B,3,1,1,,1775,2498,1112,2105
+2022-10-09,AD4682,"Recife / Recife (REC/SBRF)","Goiania / Goiania (GYN/SBGO)",17:05:00,20:50:00,03:45:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320-200 (A320)",,18C,3,1,1,,2498,1084,1112,2059
+2022-12-10,AD4763,"Campinas / Viracopos (VCP/SBKP)","Fortaleza / Fortaleza (FOR/SBFZ)",00:20:00,02:40:00,02:20:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRY,12F,1,4,0,,3150,916,1112,2127
+2022-12-10,AD5064,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",21:35:00,23:05:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRK,12F,1,4,0,,1084,3150,1112,2127
+2022-12-30,AD4247,"Fortaleza / Fortaleza (FOR/SBFZ)","Belo Horizonte / Tancredo Neves International (CNF/SBCF)",02:40:00,06:25:00,03:45:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",PR-AYY,1D,1,4,4,,916,587,1112,2016
+2022-12-30,AD4223,"Belo Horizonte / Tancredo Neves International (CNF/SBCF)","Goiania / Goiania (GYN/SBGO)",09:30:00,11:00:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",PR-AUH,2D,3,4,4,,587,1084,1112,2016
+2023-12-12,LA3754,"Goiania / Goiania (GYN/SBGO)","Brasilia / Brasilia (BSB/SBBR)",07:20:00,08:05:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MHF,10A,1,1,2,,1084,407,2656,27
+2023-12-12,LA3756,"Brasilia / Brasilia (BSB/SBBR)","Goiania / Goiania (GYN/SBGO)",22:05:00,22:50:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A319 (A319)",PT-TMC,6A,3,1,2,,407,1084,2656,26
+2024-01-18,LA3756,"Brasilia / Brasilia (BSB/SBBR)","Goiania / Goiania (GYN/SBGO)",22:05:00,22:50:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A320neo (A20N)",PR-XBD,,3,1,2,,407,1084,2656,2127
+2024-01-18,LA3754,"Goiania / Goiania (GYN/SBGO)","Brasilia / Brasilia (BSB/SBBR)",07:20:00,08:05:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A321neo (A21N)",PS-LBB,16A,1,1,2,,1084,407,2656,2128
+2024-05-30,LA3545,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",19:45:00,21:25:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-MXA,14B,2,1,1,,1084,1043,2656,28
+2024-05-31,LA8004,"Sao Paulo / Guarulhos (GRU/SBGR)","Lima / Jorge Chavez International (LIM/SPIM)",03:30:00,07:00:00,05:30:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-TYS,24A,2,1,1,,1043,1626,2656,27
+2024-05-31,LA2458,"Lima / Jorge Chavez International (LIM/SPIM)","Cancun / Cancun (CUN/MMUN)",08:55:00,14:25:00,05:30:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",CC-BAA,25E,2,1,1,,1626,639,2656,27
+2024-06-08,LA2459,"Cancun / Cancun (CUN/MMUN)","Lima / Jorge Chavez International (LIM/SPIM)",15:45:00,20:55:00,05:10:00,"LATAM Airlines (LA/LAN)","Airbus A319 (A319)",CC-COY,17C,3,1,1,,639,1626,2656,26
+2024-06-09,LA2402,"Lima / Jorge Chavez International (LIM/SPIM)","Brasilia / Brasilia (BSB/SBBR)",00:30:00,06:55:00,04:25:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",CC-BJE,20A,1,1,1,,1626,407,2656,27
+2024-06-09,LA3755,"Brasilia / Brasilia (BSB/SBBR)","Goiania / Goiania (GYN/SBGO)",09:05:00,09:55:00,00:50:00,"LATAM Airlines (LA/LAN)","Airbus A320neo (A20N)",PR-XBI,5F,1,4,1,,407,1084,2656,2127
+2024-06-11,AD2869,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",10:35:00,12:00:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRR,15C,3,1,2,,1084,3150,1112,2127
+2024-06-12,AD4326,"Campinas / Viracopos (VCP/SBKP)","Goiania / Goiania (GYN/SBGO)",23:15:00,00:40:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRH,9D,3,1,0,,3150,1084,1112,2127
+2024-08-22,G31441,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",19:20:00,21:05:00,01:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GUJ,23D,0,1,1,,1084,1043,330,231
+2024-08-22,G31586,"Sao Paulo / Guarulhos (GRU/SBGR)","Fortaleza / Fortaleza (FOR/SBFZ)",23:30:00,02:55:00,03:25:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GTC,30F,3,1,1,,1043,916,330,231
+2024-08-31,G32033,"Fortaleza / Fortaleza (FOR/SBFZ)","Rio de Janeiro / Galeao (GIG/SBGL)",17:20:00,20:40:00,03:20:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GGP,30C,3,1,1,,916,991,330,231
+2024-08-31,G32030,"Rio de Janeiro / Galeao (GIG/SBGL)","Goiania / Goiania (GYN/SBGO)",21:20:00,23:05:00,01:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GTE,32F,1,1,1,,991,1084,330,231
+2024-10-31,LA3545,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",20:55:00,22:45:00,01:50:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-MXI,,0,1,0,,1084,1043,2656,28
+2024-10-31,LA3308,"Sao Paulo / Guarulhos (GRU/SBGR)","Florianopolis / Florianopolis (FLN/SBFL)",23:40:00,00:55:00,01:15:00,"LATAM Airlines (LA/LAN)","Airbus A321neo (A21N)",PS-LBH,,0,1,1,,1043,893,2656,2128
+2024-11-04,LA3089,"Florianopolis / Florianopolis (FLN/SBFL)","Sao Paulo / Congonhas (CGH/SBSP)",07:35:00,08:45:00,01:10:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MYI,,0,1,0,,893,533,2656,27
+2024-11-04,LA3996,"Sao Paulo / Congonhas (CGH/SBSP)","Goiania / Goiania (GYN/SBGO)",09:45:00,11:20:00,01:35:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MHA,,0,1,0,,533,1084,2656,27
+2025-01-31,AD4001,"Recife / Recife (REC/SBRF)","Goiania / Goiania (GYN/SBGO)",22:15:00,02:00:00,03:45:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YSH,15A,1,1,0,,2498,1084,1112,2127
+2025-01-31,AD4150,"Recife / Recife (REC/SBRF)","Fortaleza / Fortaleza (FOR/SBFZ)",08:10:00,09:30:00,01:20:00,"Azul Brazilian Airlines (AD/AZU)","Embraer Embraer E195-E2 (E295)",PS-AEB,17A,0,1,1,,2498,916,1112,2147
+2025-02-15,AD6091,"Fortaleza / Fortaleza (FOR/SBFZ)","Campinas / Viracopos (VCP/SBKP)",03:15:00,07:35:00,04:20:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRU,14C,3,1,1,,916,3150,1112,2127
+2025-02-15,AD2695,"Campinas / Viracopos (VCP/SBKP)","Goiania / Goiania (GYN/SBGO)",09:40:00,11:05:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Embraer Embraer E195-E2 (E295)",PS-AED,7D,1,0,1,,3150,1084,1112,2147
+2025-02-17,AD5047,"Campinas / Viracopos (VCP/SBKP)","Aracatuba / Aracatuba (ARU/SBAU)",09:10:00,10:30:00,01:20:00,"Azul Brazilian Airlines (AD/AZU)","ATR 72-600 (AT76)",PR-AQZ,7D,1,1,2,,3150,158,1112,2105
+2025-02-17,AD4327,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",05:55:00,07:20:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YSI,22A,1,0,2,,1084,3150,1112,2127
+2025-02-18,AD2874,"Aracatuba / Aracatuba (ARU/SBAU)","Campinas / Viracopos (VCP/SBKP)",19:05:00,20:20:00,01:15:00,"Azul Brazilian Airlines (AD/AZU)","ATR 72-600 (AT76)",PR-TKM,5B,3,1,2,,158,3150,1112,2105
+2025-02-18,AD4326,"Campinas / Viracopos (VCP/SBKP)","Goiania / Goiania (GYN/SBGO)",23:05:00,00:30:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRK,19A,1,1,2,,3150,1084,1112,2127
+2025-04-10,AD5064,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",07:00:00,08:30:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YSK,1E,2,2,2,,1084,3150,1112,2127
+2025-04-10,AD4336,"Campinas / Viracopos (VCP/SBKP)","Cuiaba / Cuiaba (CGB/SBCY)",09:10:00,10:20:00,02:10:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRO,5E,2,1,2,,3150,532,1112,2127
+2025-04-11,AD4828,"Cuiaba / Cuiaba (CGB/SBCY)","Goiania / Goiania (GYN/SBGO)",08:10:00,10:35:00,01:25:00,"Azul Brazilian Airlines (AD/AZU)","Embraer ERJ-195 (E195)",PR-AUM,19D,1,1,2,,532,1084,1112,2016
+2025-06-13,LA4648,"Goiania / Goiania (GYN/SBGO)","Brasilia / Brasilia (BSB/SBBR)",12:00:00,12:40:00,00:40:00,"LATAM Airlines (LA/LAN)","Airbus A319 (A319)",PR-MYL,,3,1,1,,1084,407,2656,26
+2025-06-13,LA3732,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",13:45:00,16:25:00,02:40:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-MXQ,,2,1,1,,407,916,2656,28
+2025-06-25,LA3741,"Fortaleza / Fortaleza (FOR/SBFZ)","Brasilia / Brasilia (BSB/SBBR)",14:15:00,16:55:00,02:40:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-TYK,25D,3,1,1,,916,407,2656,27
+2025-06-25,LA3756,"Brasilia / Brasilia (BSB/SBBR)","Goiania / Goiania (GYN/SBGO)",21:05:00,21:50:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A321neo (A21N)",PS-LBL,36F,1,1,1,,407,1084,2656,2128
+2025-10-23,LA3757,"Goiania / Goiania (GYN/SBGO)","Brasilia / Brasilia (BSB/SBBR)",19:45:00,20:25:00,00:40:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MHR,26C,3,1,0,,1084,407,2656,27
+2025-10-23,LA3734,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",22:50:00,00:25:00,01:35:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-XPI,32B,2,1,1,,407,916,2656,28
+2025-10-28,G31432,"Sao Paulo / Congonhas (CGH/SBSP)","Goiania / Goiania (GYN/SBGO)",08:15:00,09:55:00,01:40:00,"GOL (G3/GLO)","Boeing 737 MAX 8 (B38M)",PS-GPA,31F,1,1,0,,533,1084,330,2123
+2025-10-28,G31443,"Fortaleza / Fortaleza (FOR/SBFZ)","Sao Paulo / Congonhas (CGH/SBSP)",02:20:00,07:05:00,04:45:00,"GOL (G3/GLO)","Boeing 737 MAX 8 (B38M)",PR-XMF,31F,0,1,0,,916,533,330,2123
+2025-12-13,LA4607,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",11:50:00,13:35:00,01:45:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-TYL,21C,3,1,1,,1084,1043,2656,27
+2025-12-13,AV184,"Sao Paulo / Guarulhos (GRU/SBGR)","Bogota / Eldorado Intl. (BOG/SKBO)",18:25:00,21:25:00,05:00:00,"Avianca (AV/AVA)","Airbus A319 (A319)",N519AV,10C,0,1,1,,1043,371,95,26
+2025-12-14,AV8452,"Bogota / Eldorado Intl. (BOG/SKBO)","Cartagena / Cartagena (CTG/SKCG)",05:00:00,06:35:00,01:35:00,"Avianca (AV/AVA)","Airbus A319 (A319)",N519AV,25K,0,1,1,,371,628,95,26
+2025-12-20,AV9547,"Cartagena / Cartagena (CTG/SKCG)","Bogota / Eldorado Intl. (BOG/SKBO)",16:20:00,17:55:00,01:35:00,"Avianca (AV/AVA)","Airbus A320 (A320)",N664AV,,3,4,0,,628,371,95,27
+2025-12-20,AV85,"Bogota / Eldorado Intl. (BOG/SKBO)","Sao Paulo / Guarulhos (GRU/SBGR)",21:25:00,06:40:00,07:15:00,"Avianca (AV/AVA)","Airbus A320 (A320)",HK-5407,11D,3,4,1,,371,1043,95,27
+2025-12-21,LA3372,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",08:25:00,10:00:00,01:35:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",PT-MXB,25D,3,1,1,,1043,1084,2656,28
+2026-02-25,AD4567,"Goiania / Goiania (GYN/SBGO)","Campinas / Viracopos (VCP/SBKP)",20:30:00,22:00:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YRS,8D,3,4,2,,1084,3150,1112,2127
+2026-02-27,AD2695,"Campinas / Viracopos (VCP/SBKP)","Goiania / Goiania (GYN/SBGO)",08:15:00,09:45:00,01:30:00,"Azul Brazilian Airlines (AD/AZU)","Airbus A320neo (A20N)",PR-YYH,15D,3,1,2,,3150,1084,1112,2127
+2026-06-23,G31439,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Congonhas (CGH/SBSP)",19:20:00,20:59:00,01:39:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",,,0,0,2,,1084,533,330,231
+2026-06-26,G31430,"Sao Paulo / Congonhas (CGH/SBSP)","Goiania / Goiania (GYN/SBGO)",07:00:00,08:45:00,01:45:00,"GOL (G3/GLO)","Boeing 737 MAX 8 (B38M)",,,0,0,2,,533,1084,330,2123
+2026-07-14,LA3543,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",14:40:00,16:20:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A319neo (A19N)",,,0,0,1,,1084,1043,2656,2126
+2026-07-14,LA763,"Sao Paulo / Guarulhos (GRU/SBGR)","Santiago / Comodoro Arturo Merino Benitez (SCL/SCEL)",21:40:00,02:05:00,05:25:00,"LATAM Airlines (LA/LAN)","Airbus A320-200 (A320)",,,0,0,1,,1043,2606,2656,2059
+2026-07-20,LA718,"Santiago / Comodoro Arturo Merino Benitez (SCL/SCEL)","Florianopolis / Florianopolis (FLN/SBFL)",06:00:00,10:25:00,03:25:00,"LATAM Airlines (LA/LAN)","Airbus A321 (A321)",CC-BEH,,0,0,1,,2606,893,2656,28
+2026-07-20,LA3703,"Florianopolis / Florianopolis (FLN/SBFL)","Sao Paulo / Congonhas (CGH/SBSP)",16:05:00,17:15:00,01:10:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MBF,,0,0,1,,893,533,2656,27
+2026-07-20,LA3616,"Sao Paulo / Congonhas (CGH/SBSP)","Goiania / Goiania (GYN/SBGO)",18:20:00,20:00:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A320 (A320)",PR-MYJ,,0,0,1,,533,1084,2656,27
+2026-10-21,LA3547,"Goiania / Goiania (GYN/SBGO)","Sao Paulo / Guarulhos (GRU/SBGR)",06:40:00,08:25:00,01:45:00,"LATAM Airlines (LA/LAN)","Airbus A321-200 (A321)",,12B,2,1,2,,1084,1043,2656,2076
+2026-10-21,LA3546,"Sao Paulo / Guarulhos (GRU/SBGR)","Goiania / Goiania (GYN/SBGO)",22:55:00,00:35:00,01:40:00,"LATAM Airlines (LA/LAN)","Airbus A320-200 (A320)",,19D,3,1,2,,1043,1084,2656,2059
+2026-10-27,LA4789,"Goiania / Goiania (GYN/SBGO)","Brasilia / Brasilia (BSB/SBBR)",18:05:00,18:50:00,00:45:00,"LATAM Airlines (LA/LAN)","Airbus A320-200 (A320)",,13E,2,1,0,,1084,407,2656,2059
+2026-10-27,LA3738,"Brasilia / Brasilia (BSB/SBBR)","Fortaleza / Fortaleza (FOR/SBFZ)",20:20:00,22:55:00,02:35:00,"LATAM Airlines (LA/LAN)","Airbus A320-200 (A320)",,8D,3,0,1,,407,916,2656,2059
+2026-11-07,G31555,"Fortaleza / Fortaleza (FOR/SBFZ)","Sao Paulo / Guarulhos (GRU/SBGR)",12:40:00,16:15:00,03:35:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GZV,,0,1,1,,916,1043,330,231
+2026-11-07,G31378,"Sao Paulo / Guarulhos (GRU/SBGR)","Rio de Janeiro / Galeao (GIG/SBGL)",19:15:00,20:20:00,01:05:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GKA,,0,1,1,,1043,991,330,231
+2026-11-07,G32064,"Rio de Janeiro / Galeao (GIG/SBGL)","Goiania / Goiania (GYN/SBGO)",21:25:00,23:10:00,01:45:00,"GOL (G3/GLO)","Boeing 737-800 (B738)",PR-GUC,,0,1,1,,991,1084,330,231

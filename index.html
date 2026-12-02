@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus voos</title>
+  <meta name="description" content="Diário de voos de Altino, exportado do FlightRadar24, com filtros e mapa.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'%3E%3Cpath d='M2 24 C16 24 18 6 32 6 S48 24 62 8' fill='none' stroke='%23c4512c' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#lista">Ir para a lista de voos</a>
+  <div class="wrap">
+    <header>
+      <div>
+        <svg class="mark" viewBox="0 0 64 32" aria-hidden="true">
+          <path d="M2 24 C16 24 18 6 32 6 S48 24 62 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="2" cy="24" r="2.4" fill="currentColor"/>
+          <circle cx="62" cy="8" r="2.4" fill="currentColor"/>
+        </svg>
+        <p class="eyebrow">Diário de bordo de Altino</p>
+        <h1>Meus voos</h1>
+        <p class="lede" id="lede">Carregando o diário…</p>
+      </div>
+      <a class="profile" href="https://my.flightradar24.com/altinodantas/" target="_blank" rel="noopener noreferrer">Perfil no FlightRadar24</a>
+    </header>
+
+    <section class="stats" aria-label="Resumo do recorte">
+      <article class="stat"><b id="s-flights">–</b><span>Voos</span></article>
+      <article class="stat"><b id="s-hours">–</b><span>No ar</span></article>
+      <article class="stat"><b id="s-km">–</b><span title="Soma das distâncias em grande círculo entre os aeroportos.">Km estimados</span></article>
+      <article class="stat"><b id="s-airports">–</b><span>Aeroportos</span></article>
+      <article class="stat"><b id="s-countries">–</b><span>Países</span></article>
+      <article class="stat"><b id="s-airlines">–</b><span>Companhias</span></article>
+    </section>
+    <p class="insight" id="insight"></p>
+
+    <section class="years" aria-labelledby="years-title">
+      <div class="section-label">
+        <h2 id="years-title">Por ano</h2>
+        <button type="button" class="linkish" id="all-years">Todos os anos</button>
+      </div>
+      <div id="timeline" class="timeline" role="group" aria-label="Filtrar por ano"></div>
+      <p class="hint">O primeiro clique isola o ano. Os seguintes incluem ou tiram.</p>
+    </section>
+
+    <div class="layout">
+      <details class="filters" id="filter-details" open>
+        <summary>Filtros</summary>
+        <form id="filter-form">
+          <label class="field">Busca
+            <input id="q" type="search" placeholder="Voo, cidade, matrícula, nota" autocomplete="off">
+          </label>
+
+          <div class="field-head">
+            <span>Companhias</span>
+            <button type="button" class="linkish" id="all-airlines">Todas</button>
+          </div>
+          <div id="airlines" class="chips" role="group" aria-label="Filtrar por companhia"></div>
+
+          <label class="field">Aeronave
+            <select id="family"></select>
+          </label>
+          <label class="field">País
+            <select id="country"></select>
+          </label>
+          <label class="field">Saindo de
+            <select id="from"></select>
+          </label>
+          <label class="field">Chegando em
+            <select id="to"></select>
+          </label>
+          <label class="field">Passou por
+            <select id="via"></select>
+          </label>
+          <label class="field">Assento
+            <select id="seat">
+              <option value="">Todos</option>
+              <option value="1">Janela</option>
+              <option value="2">Meio</option>
+              <option value="3">Corredor</option>
+              <option value="0">Não informado</option>
+            </select>
+          </label>
+          <label class="field">Cabine
+            <select id="cabin">
+              <option value="">Todas</option>
+              <option value="1">Econômica</option>
+              <option value="2">Econômica+</option>
+              <option value="3">Executiva</option>
+              <option value="4">Primeira</option>
+              <option value="0">Não informada</option>
+            </select>
+          </label>
+          <label class="field">Motivo
+            <select id="reason">
+              <option value="">Todos</option>
+              <option value="1">Lazer</option>
+              <option value="2">Negócios</option>
+              <option value="3">Tripulação</option>
+              <option value="4">Outro</option>
+              <option value="0">Não informado</option>
+            </select>
+          </label>
+          <label class="check"><input id="notes" type="checkbox"> Só voos com anotação</label>
+          <button type="button" class="clear" id="clear" disabled>Limpar filtros</button>
+        </form>
+      </details>
+
+      <div class="stage">
+        <div class="map-wrap">
+          <div id="map" role="application" aria-label="Mapa dos voos filtrados"></div>
+          <button type="button" class="map-btn" id="fit">Enquadrar</button>
+          <div id="legend" class="legend"></div>
+          <p id="map-empty" class="map-empty" hidden>Nenhum trecho neste recorte.</p>
+        </div>
+
+        <section class="list-panel" id="lista" aria-labelledby="list-title">
+          <div class="list-head">
+            <h2 id="list-title">Trechos</h2>
+            <label class="sort">Ordenar
+              <select id="sort">
+                <option value="date-desc">Data, mais recente</option>
+                <option value="date-asc">Data, mais antiga</option>
+                <option value="duration-desc">Duração</option>
+                <option value="distance-desc">Distância</option>
+                <option value="airline">Companhia</option>
+              </select>
+            </label>
+          </div>
+          <div id="active-filters" class="tokens"></div>
+          <div id="list"></div>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      <p>Distâncias em grande círculo entre os aeroportos, não o trajeto voado. Horários como estão no diário do FlightRadar24. Cabine, assento e motivo seguem os códigos do export.</p>
+      <p>Fonte: <span id="source-file">flightdiary_2026_12_02_21_12.csv</span>.</p>
+    </footer>
+  </div>
+  <noscript>Esta página precisa de JavaScript para ler o diário e desenhar o mapa.</noscript>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/airports.js"></script>
+  <script src="js/flights.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
