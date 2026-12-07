@@ -800,7 +800,18 @@
     map.on("popupopen", (event) => {
       event.popup.getElement().addEventListener("click", onPopupClick);
     });
-    window.addEventListener("resize", () => map.invalidateSize());
+    let lastMapSize = "";
+    const refreshMapSize = () => {
+      const box = document.querySelector(".map-wrap").getBoundingClientRect();
+      const size = `${Math.round(box.width)}x${Math.round(box.height)}`;
+      if (!box.width || size === lastMapSize) return;
+      lastMapSize = size;
+      map.invalidateSize();
+    };
+    window.addEventListener("resize", refreshMapSize);
+    if (window.ResizeObserver) {
+      new ResizeObserver(refreshMapSize).observe(document.querySelector(".map-wrap"));
+    }
   }
 
   function onPopupClick(event) {

@@ -49,6 +49,12 @@
     </section>
 
     <div class="layout">
+      <div class="map-wrap">
+        <div id="map" role="application" aria-label="Mapa dos voos filtrados"></div>
+        <button type="button" class="map-btn" id="fit">Enquadrar</button>
+        <div id="legend" class="legend"></div>
+        <p id="map-empty" class="map-empty" hidden>Nenhum trecho neste recorte.</p>
+      </div>
       <details class="filters" id="filter-details" open>
         <summary>Filtros</summary>
         <form id="filter-form">
@@ -112,13 +118,6 @@
       </details>
 
       <div class="stage">
-        <div class="map-wrap">
-          <div id="map" role="application" aria-label="Mapa dos voos filtrados"></div>
-          <button type="button" class="map-btn" id="fit">Enquadrar</button>
-          <div id="legend" class="legend"></div>
-          <p id="map-empty" class="map-empty" hidden>Nenhum trecho neste recorte.</p>
-        </div>
-
         <section class="list-panel" id="lista" aria-labelledby="list-title">
           <div class="list-head">
             <h2 id="list-title">Trechos</h2>
