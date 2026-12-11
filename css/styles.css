@@ -638,6 +638,10 @@ select:focus-visible {
   z-index: 0;
 }
 
+.leaflet-tile-pane {
+  filter: contrast(1.04) saturate(0.85) brightness(1.02);
+}
+
 .map-btn,
 .legend,
 .map-empty {
