@@ -641,9 +641,8 @@
     const id = state.hoverId || state.activeId;
     const latlngs = id && geometry.get(id);
     if (!latlngs) return;
-    L.polyline(latlngs, { color: "#06b6d4", weight: 10, opacity: 0.28, interactive: false, lineCap: "round" }).addTo(highlightLayer);
-    L.polyline(latlngs, { color: "#ffffff", weight: 6.5, opacity: 0.95, interactive: false, lineCap: "round" }).addTo(highlightLayer);
-    L.polyline(latlngs, { color: "#0052ff", weight: 3.5, opacity: 1, interactive: false, lineCap: "round" }).addTo(highlightLayer);
+    L.polyline(latlngs, { color: "#ffffff", weight: 7, opacity: 0.95, interactive: false, smoothFactor: 2, lineCap: "round", lineJoin: "round" }).addTo(highlightLayer);
+    L.polyline(latlngs, { color: "#0c7c78", weight: 3.5, opacity: 1, interactive: false, smoothFactor: 2, lineCap: "round", lineJoin: "round" }).addTo(highlightLayer);
   }
 
   function fitMap(list) {
