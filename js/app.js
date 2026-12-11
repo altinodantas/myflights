@@ -4,14 +4,14 @@
   const CABIN = { 0: "Não informada", 1: "Econômica", 2: "Econômica+", 3: "Executiva", 4: "Primeira" };
   const REASON = { 0: "Não informado", 1: "Lazer", 2: "Negócios", 3: "Tripulação", 4: "Outro" };
   const AIRLINE_COLOR = {
-    G3: "#e06a1f",
-    AD: "#1d4e9e",
-    LA: "#5b2bbf",
-    JJ: "#8a3ff5",
-    AF: "#0b2e6b",
-    TP: "#0f7a56",
-    AV: "#d0121a",
-    O6: "#8e1b3a",
+    G3: "#ea580c",
+    AD: "#0052ff",
+    LA: "#4f46e5",
+    JJ: "#7c3aed",
+    AF: "#0f2a60",
+    TP: "#059669",
+    AV: "#dc2626",
+    O6: "#be123c",
   };
   const AIRLINE_SHORT = {
     G3: "GOL",
@@ -388,7 +388,7 @@
       button.type = "button";
       button.className = "chip";
       button.dataset.code = code;
-      button.innerHTML = `<i style="background:${AIRLINE_COLOR[code] || "#5c564c"}"></i>${esc(shortAirline(code))} <span>${airlineCounts.get(code)}</span>`;
+      button.innerHTML = `<i style="background:${AIRLINE_COLOR[code] || "#64748b"}"></i>${esc(shortAirline(code))} <span>${airlineCounts.get(code)}</span>`;
       button.addEventListener("click", () => {
         toggleMember(state.airlines, code, airlineCodes.length);
         apply();
@@ -518,7 +518,7 @@
     }
     els.list.innerHTML = list.map((flight) => {
       const open = flight.id === state.activeId;
-      const color = AIRLINE_COLOR[flight.airlineCode] || "#5c564c";
+      const color = AIRLINE_COLOR[flight.airlineCode] || "#64748b";
       const flightNo = flight.flight ? esc(flight.flight) : "Sem número";
       const aircraft = flight.aircraft ? `<span>${esc(flight.aircraft)}</span>` : "";
       const note = flight.note ? `<p class="note-preview">${esc(flight.note)}</p>` : "";
@@ -596,9 +596,9 @@
       const latlngs = offsetRoute(AIRPORTS[group.from], AIRPORTS[group.to], bulgeKm(distance, index));
       group.flights.forEach((flight) => geometry.set(flight.id, latlngs));
       const line = L.polyline(latlngs, {
-        color: AIRLINE_COLOR[group.airlineCode] || "#5c564c",
-        weight: Math.min(6, 1.7 + Math.sqrt(group.flights.length) * 1.3),
-        opacity: 0.84,
+        color: AIRLINE_COLOR[group.airlineCode] || "#64748b",
+        weight: Math.min(5.5, 1.6 + Math.sqrt(group.flights.length) * 1.2),
+        opacity: 0.80,
         smoothFactor: 0.4,
         lineCap: "round",
         lineJoin: "round",
@@ -625,10 +625,10 @@
       const radius = Math.min(16, 4.5 + Math.sqrt(total) * 1.7);
       const marker = L.circleMarker([airport.lat, airport.lon], {
         radius,
-        color: "#fffaf6",
+        color: "#ffffff",
         weight: 2,
-        fillColor: "#1e4f4a",
-        fillOpacity: 0.95,
+        fillColor: "#0f172a",
+        fillOpacity: 0.92,
       });
       marker.bindTooltip(`${code} · ${airport.city}`, { direction: "top", offset: [0, -8] });
       marker.bindPopup(airportPopup(code, counts), { className: "fd-popup", maxWidth: 280 });
@@ -641,8 +641,8 @@
     const id = state.hoverId || state.activeId;
     const latlngs = id && geometry.get(id);
     if (!latlngs) return;
-    L.polyline(latlngs, { color: "#fffaf6", weight: 9, opacity: 0.95, interactive: false, lineCap: "round" }).addTo(highlightLayer);
-    L.polyline(latlngs, { color: "#c4512c", weight: 4, opacity: 1, interactive: false, lineCap: "round" }).addTo(highlightLayer);
+    L.polyline(latlngs, { color: "#ffffff", weight: 7, opacity: 0.95, interactive: false, smoothFactor: 2, lineCap: "round", lineJoin: "round" }).addTo(highlightLayer);
+    L.polyline(latlngs, { color: "#0c7c78", weight: 3.5, opacity: 1, interactive: false, smoothFactor: 2, lineCap: "round", lineJoin: "round" }).addTo(highlightLayer);
   }
 
   function fitMap(list) {
@@ -682,7 +682,7 @@
       const button = document.createElement("button");
       button.type = "button";
       button.dataset.code = code;
-      button.innerHTML = `<i style="background:${AIRLINE_COLOR[code] || "#5c564c"}"></i>${esc(shortAirline(code))}<em>${count}</em>`;
+      button.innerHTML = `<i style="background:${AIRLINE_COLOR[code] || "#64748b"}"></i>${esc(shortAirline(code))}<em>${count}</em>`;
       button.addEventListener("click", () => {
         toggleMember(state.airlines, code, airlineCodes.length);
         apply();
